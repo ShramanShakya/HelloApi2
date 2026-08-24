@@ -20,7 +20,7 @@ function App() {
 
   return (
     <div>
-      Message: {message}
+      Message: {message}  
     </div>
   );
 }
